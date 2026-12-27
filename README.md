@@ -27,19 +27,19 @@ I'm finishing my studies in Applied Technology (Programming track) at WE School 
 
 ### Featured Projects
 
-**[News-Portal](https://github.com/daaaahmed24031-debug/News-Portal)**: a dynamic news website with categories, search, comments, and a complete admin dashboard for managing posts, categories and comments.  
+**[News-Portal](https://github.com/doaa-ahmed-dev/News-Portal)**: a dynamic news website with categories, search, comments, and a complete admin dashboard for managing posts, categories and comments.  
 `PHP` `MySQL (PDO)` `Bootstrap 5`
 
-**[RetailStore](https://github.com/daaaahmed24031-debug/RetailStore)**: an online store with a product shop, cart, orders, login and register pages, plus an admin area.  
+**[RetailStore](https://github.com/doaa-ahmed-dev/RetailStore)**: an online store with a product shop, cart, orders, login and register pages, plus an admin area.  
 `HTML` `CSS` `JavaScript`
 
-**[furni-](https://github.com/daaaahmed24031-debug/furni-)**: a furniture store website with shop, product pages, cart, checkout, blog and contact pages.  
+**[furni-](https://github.com/doaa-ahmed-dev/furni-)**: a furniture store website with shop, product pages, cart, checkout, blog and contact pages.  
 `HTML` `CSS` `JavaScript`
 
-**[Islamic-Portal](https://github.com/daaaahmed24031-debug/Islamic-Portal)**: a small portal with Quran, Azkar and mosques pages.  
+**[Islamic-Portal](https://github.com/doaa-ahmed-dev/Islamic-Portal)**: a small portal with Quran, Azkar and mosques pages.  
 `HTML` `CSS`
 
-**[Portfolio](https://github.com/daaaahmed24031-debug/Portfolio)**: my personal portfolio page.  
+**[Portfolio](https://github.com/doaa-ahmed-dev/Portfolio)**: my personal portfolio page.  
 `HTML` `CSS` `JavaScript`
 
 <br>
