@@ -49,7 +49,7 @@ I'm finishing my studies in Applied Technology (Programming track) at WE School 
 | :--- | :--- | :--- |
 | **[News-Portal](https://github.com/doaa-ahmed-dev/News-Portal)** | News site with categories, search and comments, plus an admin dashboard for posts, categories and comments | `PHP` `MySQL` `Bootstrap 5` |
 | **[RetailStore](https://github.com/doaa-ahmed-dev/RetailStore)** | Storefront with a product catalogue, cart, orders and login, with a built-in admin area | `HTML` `CSS` `JavaScript` |
-| **[furni-](https://github.com/doaa-ahmed-dev/furni-)** | Multi-page furniture store: shop, product pages, cart, checkout, blog and contact | `Bootstrap 5` |
+| **[furni](https://github.com/doaa-ahmed-dev/furni)** | Multi-page furniture store: shop, product pages, cart, checkout, blog and contact | `Bootstrap 5` |
 | **[Portfolio](https://github.com/doaa-ahmed-dev/Portfolio)** | My personal site: about, education, certificates, projects and contact | `HTML` `CSS` `JavaScript` |
 
 Also on this account: [Dental-Clinic](https://github.com/doaa-ahmed-dev/Dental-Clinic) · [food-lover](https://github.com/doaa-ahmed-dev/food-lover) · [Appexy](https://github.com/doaa-ahmed-dev/Appexy) · [Islamic-Portal](https://github.com/doaa-ahmed-dev/Islamic-Portal) · [fitnessGem](https://github.com/doaa-ahmed-dev/fitnessGem)
